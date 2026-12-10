@@ -5,9 +5,6 @@
 <p><strong>Python &amp; System Developer</strong> · BIS Student<br>
 Compiling at Speed Force.</p>
 
-![GitHub followers](https://img.shields.io/github/followers/aboodyy-egyy?style=flat-square&color=141414&labelColor=B30000&logo=github&logoColor=FFD700)
-![EasyCima stars](https://img.shields.io/github/stars/aboodyy-egyy/easycima-graduation-project?style=flat-square&color=141414&labelColor=B30000&logo=github&logoColor=FFD700)
-
 </div>
 
 ---
@@ -23,19 +20,19 @@ Compiling at Speed Force.</p>
 
 **Languages &amp; Core**
 
-![Python](https://img.shields.io/badge/Python-141414?style=flat-square&labelColor=B30000&logo=python&logoColor=FFD700)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-141414?style=flat-square&labelColor=B30000&logo=microsoftsqlserver&logoColor=FFD700)
-![PHP](https://img.shields.io/badge/PHP-141414?style=flat-square&labelColor=B30000&logo=php&logoColor=FFD700)
-![HTML5](https://img.shields.io/badge/HTML5-141414?style=flat-square&labelColor=B30000&logo=html5&logoColor=FFD700)
-![CSS3](https://img.shields.io/badge/CSS3-141414?style=flat-square&labelColor=B30000&logo=css3&logoColor=FFD700)
+![Python](https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=FFD700)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-141414?style=flat-square&logo=microsoftsqlserver&logoColor=FFD700)
+![PHP](https://img.shields.io/badge/PHP-141414?style=flat-square&logo=php&logoColor=FFD700)
+![HTML5](https://img.shields.io/badge/HTML5-141414?style=flat-square&logo=html5&logoColor=FFD700)
+![CSS3](https://img.shields.io/badge/CSS3-141414?style=flat-square&logo=css3&logoColor=FFD700)
 
 **Tools &amp; Architecture**
 
-![Git](https://img.shields.io/badge/Git-141414?style=flat-square&labelColor=B30000&logo=git&logoColor=FFD700)
-![GitHub](https://img.shields.io/badge/GitHub-141414?style=flat-square&labelColor=B30000&logo=github&logoColor=FFD700)
-![Cursor IDE](https://img.shields.io/badge/Cursor%20IDE-141414?style=flat-square&labelColor=B30000&logo=cursor&logoColor=FFD700)
-![Draw.io](https://img.shields.io/badge/Draw.io-141414?style=flat-square&labelColor=B30000&logo=diagramsdotnet&logoColor=FFD700)
-![ERD Design](https://img.shields.io/badge/ERD%20Design-141414?style=flat-square&labelColor=B30000&logo=diagramsdotnet&logoColor=FFD700)
+![Git](https://img.shields.io/badge/Git-141414?style=flat-square&logo=git&logoColor=FFD700)
+![GitHub](https://img.shields.io/badge/GitHub-141414?style=flat-square&logo=github&logoColor=FFD700)
+![Cursor IDE](https://img.shields.io/badge/Cursor%20IDE-141414?style=flat-square&logo=cursor&logoColor=FFD700)
+![Draw.io](https://img.shields.io/badge/Draw.io-141414?style=flat-square&logo=diagramsdotnet&logoColor=FFD700)
+![ERD Design](https://img.shields.io/badge/ERD%20Design-141414?style=flat-square&logo=diagramsdotnet&logoColor=FFD700)
 
 ## Selected Projects
 
