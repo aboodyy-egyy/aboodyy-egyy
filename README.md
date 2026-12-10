@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/flash-banner.svg" alt="Abdulrahman | The Flash Inspired Developer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B30000,48:E60000,100:FFD700&height=250&section=header&text=ABDULRAHMAN%20ISSA&fontSize=48&fontColor=FFD700&fontAlignY=35&desc=PYTHON%20%26%20SYSTEM%20DEVELOPER%20%7C%20COMPILING%20AT%20SPEED%20FORCE&descSize=16&descAlignY=57&animation=fadeIn" width="100%" alt="Abdulrahman Issa — Python and System Developer">
 
-<br>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=FFD700&center=true&vCenter=true&width=720&lines=Python+%26+System+Developer;Compiling+at+Speed+Force+%E2%9A%A1;Business+Information+Systems+Student)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF1744&center=true&vCenter=true&width=700&lines=Python+%26+Flask+Developer;Building+Fast%2C+Clean+and+Useful+Projects;Graduation+Project+%7C+EasyCima)](https://git.io/typing-svg)
+**Python Automation · CLI Systems · SQL Server Architecture**
 
 </div>
 
@@ -12,84 +12,68 @@
 
 ## ⚡ About Me
 
-أنا عبدالرحمن، مطوّر مهتم ببناء تطبيقات ويب عملية وتحويل الأفكار إلى مشاريع مكتملة وعرضها بشكل احترافي.
+- Business Information Systems (BIS) student focused on practical software and information systems.
+- Build Python automation workflows that reduce repetitive work and produce reliable outputs.
+- Design modular, text-driven CLI systems with clear responsibilities and maintainable logic.
+- Explore SQL Server architecture, relational modeling, normalization, and ERD-based system design.
 
-- 🎓 طالِب وطورّت مشروع تخرج باسم **EasyCima**
-- 💻 مهتم بـ Python وWeb Development وقواعد البيانات
-- 🚀 أهتم بسرعة التطوير، وضوح الكود، وتجربة المستخدم
-- 🎯 هدفي هو تطوير مهاراتي وبناء portfolio قوي ومشاريع حقيقية
-
----
-
-## 🚀 Featured Project
-
-<table>
-  <tr>
-    <td width="100%">
-      <h3>🎬 EasyCima - إيزي سيما</h3>
-      <p>
-        منصة عربية لعرض الأفلام والممثلين والتصنيفات وإدارة التقييمات وقائمة المشاهدة وحجز مقاعد سينما بارتي.
-      </p>
-      <p>
-        <a href="https://github.com/aboodyy-egyy/easycima-graduation-project">
-          <img src="https://img.shields.io/badge/Explore_Project-FF1744?style=for-the-badge&logo=github&logoColor=white">
-        </a>
-        <a href="https://github.com/aboodyy-egyy/easycima-graduation-project/blob/master/README.md">
-          <img src="https://img.shields.io/badge/Documentation-111827?style=for-the-badge&logo=readme&logoColor=EAB308">
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=F7DF1E)
-![Flask](https://img.shields.io/badge/Flask-111827?style=for-the-badge&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-111827?style=for-the-badge&logo=sqlite&logoColor=4FC3F7)
-![HTML5](https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E44D26)
-![CSS3](https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-111827?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
-![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)
+**Languages & Core**
+
+![Python](https://img.shields.io/badge/Python-141414?style=for-the-badge&labelColor=B30000&logo=python&logoColor=FFD700)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-141414?style=for-the-badge&labelColor=B30000&logo=microsoftsqlserver&logoColor=FFD700)
+![PHP](https://img.shields.io/badge/PHP-141414?style=for-the-badge&labelColor=B30000&logo=php&logoColor=FFD700)
+![HTML5](https://img.shields.io/badge/HTML5-141414?style=for-the-badge&labelColor=B30000&logo=html5&logoColor=FFD700)
+![CSS3](https://img.shields.io/badge/CSS3-141414?style=for-the-badge&labelColor=B30000&logo=css3&logoColor=FFD700)
+
+**Tools & Architecture**
+
+![Git](https://img.shields.io/badge/Git-141414?style=for-the-badge&labelColor=B30000&logo=git&logoColor=FFD700)
+![GitHub](https://img.shields.io/badge/GitHub-141414?style=for-the-badge&labelColor=B30000&logo=github&logoColor=FFD700)
+![Cursor IDE](https://img.shields.io/badge/Cursor%20IDE-141414?style=for-the-badge&labelColor=B30000&logo=cursor&logoColor=FFD700)
+![Draw.io](https://img.shields.io/badge/Draw.io-141414?style=for-the-badge&labelColor=B30000&logo=diagramsdotnet&logoColor=FFD700)
+![ERD Design](https://img.shields.io/badge/ERD%20Design-141414?style=for-the-badge&labelColor=B30000&logo=diagramsdotnet&logoColor=FFD700)
 
 </div>
 
----
+## 🚀 Featured Projects
 
-## 📂 Projects
-
-| Project | Description | Technologies |
+| Project | Overview | Tech Stack |
 |:--|:--|:--|
-| [EasyCima](https://github.com/aboodyy-egyy/easycima-graduation-project) | Arabic movies and Cinema Party platform | Python, Flask, SQLite |
-| [Ishop](https://github.com/aboodyy-egyy/My-lovely-projects-) | Interactive Python shopping CLI | Python |
-| [My Python App](https://github.com/aboodyy-egyy/my-python-app) | Python and Git learning repository | Python, Git |
-| [GitHub Desktop Tutorial](https://github.com/aboodyy-egyy/desktop-tutorial) | Git and GitHub Desktop practice | Git, GitHub |
+| **Rich Bank System** | Modular CLI banking simulation built around a dedicated Logic Manager architecture. | Python |
+| **SSMS Report Automator** | Python workflow engine that captures SSMS outputs and compiles formatted Word documentation. | Python, SQL Server, Word |
+| **EntertainmentDB** | Normalized relational database design with schemas, ERDs, and feasibility studies. | SQL Server, Draw.io |
+| **Dark Agent** | Interactive text-driven choice game with branching narratives and state management. | Python |
 
----
+## 📡 Speed Force Comms
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&labelColor=B30000&logo=linkedin&logoColor=FFD700)](https://www.linkedin.com/in/abdulrahman-issa-9a4b87422/)
+[![Email](https://img.shields.io/badge/Email-141414?style=for-the-badge&labelColor=B30000&logo=gmail&logoColor=FFD700)](mailto:abdoelpopelnas@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-141414?style=for-the-badge&labelColor=B30000&logo=whatsapp&logoColor=FFD700)](https://wa.me/201010249882)
+[![WhatsApp_2](https://img.shields.io/badge/WhatsApp_2-141414?style=for-the-badge&labelColor=B30000&logo=whatsapp&logoColor=FFD700)](https://wa.me/201281386910)
+[![Instagram](https://img.shields.io/badge/Instagram-141414?style=for-the-badge&labelColor=B30000&logo=instagram&logoColor=FFD700)](https://www.instagram.com/aboody_egyy/)
+[![GitHub](https://img.shields.io/badge/GitHub-141414?style=for-the-badge&labelColor=B30000&logo=github&logoColor=FFD700)](https://github.com/aboodyy-egyy)
+
+</div>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aboodyy-egyy&show_icons=true&hide_border=true&theme=radical&title_color=FF1744&icon_color=F7DF1E&text_color=FFFFFF&bg_color=0D1117" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aboodyy-egyy&layout=compact&hide_border=true&theme=radical&title_color=FF1744&text_color=FFFFFF&bg_color=0D1117" height="165">
+<img src="https://github-readme-stats.vercel.app/api?username=aboodyy-egyy&show_icons=true&include_all_commits=true&hide_border=false&bg_color=0D1117&title_color=FFD700&icon_color=E60000&text_color=C9D1D9&border_color=B30000" height="175" alt="GitHub stats for Abdulrahman Issa">
+<img src="https://streak-stats.demolab.com?user=aboodyy-egyy&background=0D1117&ring=FFD700&fire=E60000&currStreakLabel=FFD700&sideLabels=C9D1D9&currStreakNum=FFD700&sideNums=FFD700&dates=8B949E&border=B30000" height="175" alt="GitHub contribution streak">
 
 </div>
 
----
-
 <div align="center">
 
-### ⚡ Fast, focused, and always improving.
+### ⚡ Focused systems. Thoughtful automation. Speed Force execution.
 
-<a href="https://github.com/aboodyy-egyy">
-  <img src="https://img.shields.io/badge/GitHub-aboodyy--egyy-FF1744?style=for-the-badge&logo=github&logoColor=white">
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,52:E60000,100:B30000&height=120&section=footer" width="100%" alt="Red and gold Speed Force footer">
 
 </div>
